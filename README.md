@@ -1,7 +1,6 @@
 # Personal Portfolio Website
 
 A clean, modern, and responsive personal portfolio website showcasing my skills as a Full-Stack Developer and Content Writer.
-
 ## 🚀 Features
 
 - **Responsive Design** - Works perfectly on desktop, tablet, and mobile
@@ -168,7 +167,6 @@ Disable typewriter effect by removing this from `script.js`:
 - Safari (latest)
 - Edge (latest)
 - Mobile browsers
-
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
