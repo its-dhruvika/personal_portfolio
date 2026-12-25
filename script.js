@@ -3,7 +3,7 @@ const navToggle = document.getElementById('nav-toggle');
 const navMenu = document.getElementById('nav-menu');
 const navLinks = document.querySelectorAll('.nav-link');
 
-// Toggle mobile menu
+
 if (navToggle) {
     navToggle.addEventListener('click', () => {
         navToggle.classList.toggle('active');
@@ -31,7 +31,6 @@ document.addEventListener('click', (e) => {
 
 // Header scroll effect
 const header = document.getElementById('header');
-
 window.addEventListener('scroll', () => {
     if (window.pageYOffset > 0) {
         header.style.background = 'rgba(15, 15, 15, 0.95)';
@@ -63,7 +62,6 @@ function scrollActive() {
         }
     });
 }
-
 window.addEventListener('scroll', scrollActive);
 
 // Intersection Observer for fade-in animations
@@ -88,7 +86,6 @@ document.querySelectorAll('.project-card, .skill-card, .stat-card, .contact-card
     el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
     observer.observe(el);
 });
-
 // Smooth scroll for anchor links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
